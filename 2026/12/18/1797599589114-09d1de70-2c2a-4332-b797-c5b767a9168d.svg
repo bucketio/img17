@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="574" height="174" viewBox="0 0 574 174">
+<rect width="100%" height="100%" fill="white" rx="3"/>
+<g stroke="#151515" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M14 53H73.0M103.0 53H119.0M159.0 53H218" />
+<rect x="73.0" y="47.5" width="30" height="11"/>
+<path d="M119.0 53a5 5 0 0 1 10 0a5 5 0 0 1 10 0a5 5 0 0 1 10 0a5 5 0 0 1 10 0" />
+<path d="M14 141L218 141" />
+<circle cx="14" cy="53" r="3.4" fill="white"/>
+<circle cx="14" cy="141" r="3.4" fill="white"/>
+<circle cx="218" cy="53" r="3.4" fill="white"/>
+<circle cx="218" cy="141" r="3.4" fill="white"/>
+<path d="M43 53V93.0m-12 0h24M31 104.0q12 -7 24 0M43 100.5V141" />
+<text x="64" y="103" font-size="18" stroke="none" fill="#151515" font-style="italic" font-family="Times New Roman, STIX Two Text, serif" text-anchor="middle">j</text>
+<text x="78" y="94" font-size="16" stroke="none" fill="#151515" font-style="italic" font-family="Times New Roman, STIX Two Text, serif" text-anchor="middle">B</text>
+<path d="M70 98L86 98" />
+<text x="78" y="113" font-size="15" stroke="none" fill="#151515" font-style="normal" font-family="Times New Roman, STIX Two Text, serif" text-anchor="middle">2</text>
+<path d="M189 53V93.0m-12 0h24M177 104.0q12 -7 24 0M189 100.5V141" />
+<text x="210" y="103" font-size="18" stroke="none" fill="#151515" font-style="italic" font-family="Times New Roman, STIX Two Text, serif" text-anchor="middle">j</text>
+<text x="224" y="94" font-size="16" stroke="none" fill="#151515" font-style="italic" font-family="Times New Roman, STIX Two Text, serif" text-anchor="middle">B</text>
+<path d="M216 98L232 98" />
+<text x="224" y="113" font-size="15" stroke="none" fill="#151515" font-style="normal" font-family="Times New Roman, STIX Two Text, serif" text-anchor="middle">2</text>
+<text x="116" y="36" font-size="18" stroke="none" fill="#151515" font-style="italic" font-family="Times New Roman, STIX Two Text, serif" text-anchor="middle">R + jX</text>
+<text x="116" y="166" font-size="20" stroke="none" fill="#151515" font-style="italic" font-family="Times New Roman, STIX Two Text, serif" text-anchor="middle">π</text>
+<path d="M282 53H308.0M338.0 53H354.0M394.0 53H420" />
+<rect x="308.0" y="47.5" width="30" height="11"/>
+<path d="M354.0 53a5 5 0 0 1 10 0a5 5 0 0 1 10 0a5 5 0 0 1 10 0a5 5 0 0 1 10 0" />
+<path d="M420 53H446.0M476.0 53H492.0M532.0 53H558" />
+<rect x="446.0" y="47.5" width="30" height="11"/>
+<path d="M492.0 53a5 5 0 0 1 10 0a5 5 0 0 1 10 0a5 5 0 0 1 10 0a5 5 0 0 1 10 0" />
+<path d="M282 141L558 141" />
+<circle cx="282" cy="53" r="3.4" fill="white"/>
+<circle cx="282" cy="141" r="3.4" fill="white"/>
+<circle cx="558" cy="53" r="3.4" fill="white"/>
+<circle cx="558" cy="141" r="3.4" fill="white"/>
+<path d="M420 53V93.0m-12 0h24M408 104.0q12 -7 24 0M420 100.5V141" />
+<text x="451" y="103" font-size="18" stroke="none" fill="#151515" font-style="italic" font-family="Times New Roman, STIX Two Text, serif" text-anchor="middle">jB</text>
+<text x="351" y="19" font-size="17" stroke="none" fill="#151515" font-style="italic" font-family="Times New Roman, STIX Two Text, serif" text-anchor="middle">R + jX</text>
+<path d="M321 23L381 23" />
+<text x="351" y="39" font-size="16" stroke="none" fill="#151515" font-style="normal" font-family="Times New Roman, STIX Two Text, serif" text-anchor="middle">2</text>
+<text x="489" y="19" font-size="17" stroke="none" fill="#151515" font-style="italic" font-family="Times New Roman, STIX Two Text, serif" text-anchor="middle">R + jX</text>
+<path d="M459 23L519 23" />
+<text x="489" y="39" font-size="16" stroke="none" fill="#151515" font-style="normal" font-family="Times New Roman, STIX Two Text, serif" text-anchor="middle">2</text>
+<text x="420" y="166" font-size="20" stroke="none" fill="#151515" font-style="italic" font-family="Times New Roman, STIX Two Text, serif" text-anchor="middle">T</text>
+</g>
+</svg>
